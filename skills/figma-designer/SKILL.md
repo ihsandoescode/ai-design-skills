@@ -224,12 +224,12 @@ The font is the file's one typeface (any font). Style names go in folders (`Head
 
 | Folder / Style | Scale step | Size / line height | Weight |
 |---|---|---|---|
-| Heading / Heading 1 | `text-6xl` | 60 / 60 | Regular |
-| Heading / Heading 2 | `text-5xl` | 48 / 48 | Regular |
-| Heading / Heading 3 | `text-4xl` | 36 / 40 | Regular |
-| Heading / Heading 4 | `text-3xl` | 30 / 36 | Regular |
-| Heading / Heading 5 | `text-2xl` | 24 / 32 | Regular |
-| Heading / Heading 6 | `text-xl` | 20 / 28 | Regular |
+| Heading / Heading 1 | `text-6xl` | 60 / 60 | Semibold |
+| Heading / Heading 2 | `text-5xl` | 48 / 48 | Semibold |
+| Heading / Heading 3 | `text-4xl` | 36 / 40 | Semibold |
+| Heading / Heading 4 | `text-3xl` | 30 / 36 | Semibold |
+| Heading / Heading 5 | `text-2xl` | 24 / 32 | Semibold |
+| Heading / Heading 6 | `text-xl` | 20 / 28 | Semibold |
 | Title / Title 1 | `text-xl` | 20 / 28 | Medium |
 | Title / Title 2 | `text-lg` | 18 / 28 | Medium |
 | Title / Title 3 | `text-base` | 16 / 24 | Medium |
@@ -332,16 +332,23 @@ Modes `Light` and `Dark`. Every value is an alias to a Core Color. The Dark colu
 | Action/Primary | Primary/500 |
 | Action/Primary-Hover | Primary/700 |
 | Action/Primary-Click | Primary/600 |
-| Action/Primary-Disabled | Primary/700 |
+| Action/Primary-Disabled | Primary/800 |
 | Action/Secondary | Grayscale/600 |
 | Action/Secondary-Hover | Grayscale/750 |
 | Action/Secondary-Click | Grayscale/700 |
+| Action/Secondary-Disabled | Grayscale/800 |
+| Action/Tertiary | Grayscale/850 |
+| Action/Tertiary-Hover | Grayscale/800 |
+| Action/Tertiary-Click | Grayscale/750 |
+| Action/Tertiary-Disabled | Grayscale/900 |
 | Action/Error | Red/700 |
 | Action/Error-Hover | Red/800 |
-| Action/Error-Disabled | Red/800 |
+| Action/Error-Click | Red/600 |
+| Action/Error-Disabled | Red/900 |
 | Action/Error-Subtle | Red/150 |
 | Action/Warning | Yellow/500 |
 | Action/Warning - Hover | Yellow/700 |
+| Action/Warning - Click | Yellow/600 |
 | Action/Warning - Disabled | Yellow/800 |
 | Action/Warning - Subtle | Yellow/100 |
 
